@@ -1,36 +1,36 @@
 {
   "redirects": [
     {
-      "source": "/:path*",
+      "source": "/(.*)",
       "has": [
         {
           "type": "host",
           "value": "estebanmarco.ch"
         }
       ],
-      "destination": "https://emlab.ch/:path*",
+      "destination": "https://emlab.ch/$1",
       "permanent": true
     },
     {
-      "source": "/:path*",
+      "source": "/(.*)",
       "has": [
         {
           "type": "host",
           "value": "www.estebanmarco.ch"
         }
       ],
-      "destination": "https://emlab.ch/:path*",
+      "destination": "https://emlab.ch/$1",
       "permanent": true
     },
     {
-      "source": "/:path*",
+      "source": "/(.*)",
       "has": [
         {
           "type": "host",
           "value": "www.emlab.ch"
         }
       ],
-      "destination": "https://emlab.ch/:path*",
+      "destination": "https://emlab.ch/$1",
       "permanent": true
     },
     {
