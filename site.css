@@ -520,3 +520,9 @@ h1.eyebrow{font:400 14px/1.5 var(--sans);letter-spacing:normal}
 .deep .h3{font-size:30px;line-height:1.2}
 .deep .p{margin-top:12px;font-size:17px;line-height:1.6}
 @media (max-width:820px){.deep .dgrid{grid-template-columns:1fr;gap:32px}.deep .h3{font-size:26px}}
+
+/* selector de idioma siempre visible en la cabecera (3-12-2026) */
+.hdr .hl{font:500 14px/1 var(--ui);gap:14px;letter-spacing:.03em}
+.hdr .hl a{opacity:.5;padding:6px 0}
+.hdr .hl a.on{opacity:1;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
+@media (max-width:820px){.hdr-r{gap:22px}.hdr .hl{font-size:15px;gap:16px}}

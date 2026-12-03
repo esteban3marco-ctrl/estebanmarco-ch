@@ -1,6 +1,39 @@
 {
   "redirects": [
     {
+      "source": "/en",
+      "has": [
+        {
+          "type": "host",
+          "value": "estebanmarco.ch"
+        }
+      ],
+      "destination": "https://emlab.ch/",
+      "permanent": true
+    },
+    {
+      "source": "/en/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "estebanmarco.ch"
+        }
+      ],
+      "destination": "https://emlab.ch/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/fr/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "estebanmarco.ch"
+        }
+      ],
+      "destination": "https://emlab.ch/fr/:path*",
+      "permanent": true
+    },
+    {
       "source": "/(.*)",
       "has": [
         {
@@ -8,7 +41,40 @@
           "value": "estebanmarco.ch"
         }
       ],
-      "destination": "https://emlab.ch/$1",
+      "destination": "https://emlab.ch/de/$1",
+      "permanent": true
+    },
+    {
+      "source": "/en",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.estebanmarco.ch"
+        }
+      ],
+      "destination": "https://emlab.ch/",
+      "permanent": true
+    },
+    {
+      "source": "/en/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.estebanmarco.ch"
+        }
+      ],
+      "destination": "https://emlab.ch/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/fr/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.estebanmarco.ch"
+        }
+      ],
+      "destination": "https://emlab.ch/fr/:path*",
       "permanent": true
     },
     {
@@ -19,7 +85,7 @@
           "value": "www.estebanmarco.ch"
         }
       ],
-      "destination": "https://emlab.ch/$1",
+      "destination": "https://emlab.ch/de/$1",
       "permanent": true
     },
     {
@@ -34,8 +100,33 @@
       "permanent": true
     },
     {
+      "source": "/en",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/en/:path*",
+      "destination": "/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/impressum.html",
+      "destination": "/de/impressum.html",
+      "permanent": true
+    },
+    {
+      "source": "/datenschutz.html",
+      "destination": "/de/datenschutz.html",
+      "permanent": true
+    },
+    {
       "source": "/service-voice.html",
       "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/de/service-voice.html",
+      "destination": "/de/",
       "permanent": true
     },
     {

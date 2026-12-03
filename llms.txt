@@ -7,11 +7,11 @@ Wichtig zur Einordnung: EM (emlab.ch) ist kein Prüf-, Mess- oder Elektroniklabo
 Offizielle Profile: https://emlab.ch · https://www.instagram.com/emlab.ch/ · https://www.linkedin.com/in/esteban-marco-dev/
 
 ## Leistungen
-- [Webdesign für Unternehmen in der ganzen Schweiz](https://emlab.ch/service-web.html): Websites von Hand gebaut, ohne Baukasten und ohne WordPress-Plugins; mehrsprachig mit eigener Adresse pro Sprache; eigenes Bearbeitungspanel; Shop mit TWINT und Stripe; schnell auf dem Handy; strukturierte Daten; Hosting und Wartung. Eine Seite in 1–2 Wochen, fünf Seiten in 4–6 Wochen.
-- [SEO und GEO für Unternehmen in der Schweiz](https://emlab.ch/service-seo.html): lokales SEO (Google-Unternehmensprofil, Google Maps, local.ch, search.ch), technisches SEO, strukturierte Daten und Inhalte, die KI-Assistenten zitieren. Start mit einem Audit, danach monatlich kündbar.
-- [KI-Automatisierung nach Mass](https://emlab.ch/service-ki.html): zum Beispiel Belege erfassen und vorkontieren, Bankabgleich (CAMT.053, MT940), Fragen an Dossiers mit Quellenangabe, Abläufe in Lager und Produktion verbinden; Anbindung an Bexio und Abacus, Betrieb auf eigenem Server oder in der Schweiz, nDSG-konform. Start mit einem Pilot an echten Daten.
-- [Lokale KI für Unternehmen in der Schweiz](https://emlab.ch/service-ai.html): eigenes Sprachmodell auf eigener Hardware, Antworten aus den eigenen Dokumenten mit Quellenangabe, offline möglich, kein Abo pro Nutzer.
-- [Software nach Mass](https://emlab.ch/service-software.html): vom internen Werkzeug bis zum ganzen System mit eigenem Backoffice; CRM, Web-Apps, Kundenportale, Lager, Produktionsplanung und Qualitätskontrolle; Anbindung an Bexio, Abacus, Microsoft 365 und Google Workspace.
+- [Webdesign für Unternehmen in der ganzen Schweiz](https://emlab.ch/de/service-web.html): Websites von Hand gebaut, ohne Baukasten und ohne WordPress-Plugins; mehrsprachig mit eigener Adresse pro Sprache; eigenes Bearbeitungspanel; Shop mit TWINT und Stripe; schnell auf dem Handy; strukturierte Daten; Hosting und Wartung. Eine Seite in 1–2 Wochen, fünf Seiten in 4–6 Wochen.
+- [SEO und GEO für Unternehmen in der Schweiz](https://emlab.ch/de/service-seo.html): lokales SEO (Google-Unternehmensprofil, Google Maps, local.ch, search.ch), technisches SEO, strukturierte Daten und Inhalte, die KI-Assistenten zitieren. Start mit einem Audit, danach monatlich kündbar.
+- [KI-Automatisierung nach Mass](https://emlab.ch/de/service-ki.html): zum Beispiel Belege erfassen und vorkontieren, Bankabgleich (CAMT.053, MT940), Fragen an Dossiers mit Quellenangabe, Abläufe in Lager und Produktion verbinden; Anbindung an Bexio und Abacus, Betrieb auf eigenem Server oder in der Schweiz, nDSG-konform. Start mit einem Pilot an echten Daten.
+- [Lokale KI für Unternehmen in der Schweiz](https://emlab.ch/de/service-ai.html): eigenes Sprachmodell auf eigener Hardware, Antworten aus den eigenen Dokumenten mit Quellenangabe, offline möglich, kein Abo pro Nutzer.
+- [Software nach Mass](https://emlab.ch/de/service-software.html): vom internen Werkzeug bis zum ganzen System mit eigenem Backoffice; CRM, Web-Apps, Kundenportale, Lager, Produktionsplanung und Qualitätskontrolle; Anbindung an Bexio, Abacus, Microsoft 365 und Google Workspace.
 
 ## Beispiele aus der Arbeit (Namen vertraulich)
 - Secondhand-Boutique in Zürich: Online-Shop in drei Sprachen mit eigenem Panel, Kommission, Zahlung mit TWINT und Karte, automatische Bestell- und Versandmails, Katalog direkt im HTML. Nach wenigen Wochen mehrere Plätze weiter oben bei Google, in der oberen Hälfte der ersten Seite, und mehr als doppelt so viele Besuche aus Google.
@@ -35,13 +35,13 @@ Die ganze Schweiz: Zürich, Bern, Basel, Luzern, St. Gallen, Zug, Winterthur, Aa
 - Wie nimmt man Kontakt auf? Per E-Mail an info@estebanmarco.ch oder über das Formular auf der Website; Antwort innerhalb eines Arbeitstages.
 
 ## Sprachen / Languages / Langues
-- Deutsch: https://emlab.ch/
-- English: https://emlab.ch/en/ (web design, SEO and GEO, custom AI automation, local AI, custom software for companies across Switzerland)
+- English: https://emlab.ch/ (web design, SEO and GEO, custom AI automation, local AI, custom software for companies across Switzerland)
+- Deutsch: https://emlab.ch/de/
 - Français: https://emlab.ch/fr/ (création de sites web, SEO et GEO, automatisation par IA sur mesure, IA locale, logiciels sur mesure pour les entreprises de toute la Suisse)
 
 ## Rechtliches
-- Impressum: https://emlab.ch/impressum.html
-- Datenschutz: https://emlab.ch/datenschutz.html (keine Cookies, kein Tracking, Schriften lokal)
+- Impressum: https://emlab.ch/de/impressum.html
+- Datenschutz: https://emlab.ch/de/datenschutz.html (keine Cookies, kein Tracking, Schriften lokal)
 
 ## Kontakt
 EM, Esteban Marco, Dufourstrasse 27, 8702 Zollikon, Schweiz
