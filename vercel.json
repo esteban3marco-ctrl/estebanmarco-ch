@@ -12,6 +12,17 @@
       "permanent": true
     },
     {
+      "source": "/en/",
+      "has": [
+        {
+          "type": "host",
+          "value": "estebanmarco.ch"
+        }
+      ],
+      "destination": "https://emlab.ch/",
+      "permanent": true
+    },
+    {
       "source": "/en/:path*",
       "has": [
         {
@@ -46,6 +57,17 @@
     },
     {
       "source": "/en",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.estebanmarco.ch"
+        }
+      ],
+      "destination": "https://emlab.ch/",
+      "permanent": true
+    },
+    {
+      "source": "/en/",
       "has": [
         {
           "type": "host",
@@ -101,6 +123,11 @@
     },
     {
       "source": "/en",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/en/",
       "destination": "/",
       "permanent": true
     },
