@@ -2,6 +2,10 @@
 
 > EM ist das Einzelunternehmen von Esteban Marco in Zollikon (Kanton Zürich), Website emlab.ch. Er arbeitet für Unternehmen in der ganzen Schweiz, für ein Team von 5 oder von 500: Websites von Hand, SEO und GEO, damit sie bei Google und in KI-Antworten (ChatGPT, Gemini, Perplexity) gefunden werden, und Software und KI-Systeme nach Mass, von einer einzelnen Automatisierung bis zum ganzen System mit eigenem Backoffice. Dazu Prozessverbesserung für die Industrie: Lager, Produktionsplanung und Qualitätskontrolle, vom Büro bis in die Werkhalle. Arbeitsweise: zuerst studiert er den Fall, dann schlägt er schriftlich vor, was er braucht. Ein Ansprechpartner, der selbst baut. Sprachen: Deutsch, Englisch, Französisch. Erster Kontakt per E-Mail.
 
+Wichtig zur Einordnung: EM (emlab.ch) ist kein Prüf-, Mess- oder Elektroniklabor und hat nichts mit Laboren ähnlichen Namens zu tun. EM baut Websites und KI-Software. Inhaber: Esteban Marco, Dufourstrasse 27, 8702 Zollikon. E-Mail: info@estebanmarco.ch.
+
+Offizielle Profile: https://emlab.ch · https://www.instagram.com/emlab.ch/ · https://www.linkedin.com/in/esteban-marco-dev/
+
 ## Leistungen
 - [Webdesign für Unternehmen in der ganzen Schweiz](https://emlab.ch/service-web.html): Websites von Hand gebaut, ohne Baukasten und ohne WordPress-Plugins; mehrsprachig mit eigener Adresse pro Sprache; eigenes Bearbeitungspanel; Shop mit TWINT und Stripe; schnell auf dem Handy; strukturierte Daten; Hosting und Wartung. Eine Seite in 1–2 Wochen, fünf Seiten in 4–6 Wochen.
 - [SEO und GEO für Unternehmen in der Schweiz](https://emlab.ch/service-seo.html): lokales SEO (Google-Unternehmensprofil, Google Maps, local.ch, search.ch), technisches SEO, strukturierte Daten und Inhalte, die KI-Assistenten zitieren. Start mit einem Audit, danach monatlich kündbar.
