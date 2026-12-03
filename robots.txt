@@ -5,4 +5,4 @@ Disallow: /02_konto-abgleich.html
 Disallow: /03_treuhand-assistent.html
 Disallow: /demos/
 Disallow: /webs/
-Sitemap: https://estebanmarco.ch/sitemap.xml
+Sitemap: https://emlab.ch/sitemap.xml

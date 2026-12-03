@@ -1,13 +1,13 @@
-# Esteban Marco: Webdesign, SEO und KI für KMU in der ganzen Schweiz
+# EM: Webdesign, SEO und KI-Software nach Mass in der Schweiz
 
-> Esteban Marco ist ein Einzelunternehmen in Zollikon (Kanton Zürich). Er baut für kleine und mittlere Unternehmen (KMU) in der ganzen Schweiz Websites von Hand, sorgt mit SEO und GEO dafür, dass sie bei Google und in KI-Antworten (ChatGPT, Gemini, Perplexity) gefunden werden, automatisiert Büroarbeit mit KI, richtet private KI auf eigener Hardware ein und entwickelt Software und CRM nach Mass. Ein Ansprechpartner, der selbst baut. Festpreis, schriftlich vereinbart. Code und Daten gehören dem Kunden. Sprachen: Deutsch, Englisch, Französisch. Erster Kontakt per E-Mail.
+> EM ist das Einzelunternehmen von Esteban Marco in Zollikon (Kanton Zürich), Website emlab.ch. Er arbeitet für Unternehmen in der ganzen Schweiz, für ein Team von 5 oder von 500: Websites von Hand, SEO und GEO, damit sie bei Google und in KI-Antworten (ChatGPT, Gemini, Perplexity) gefunden werden, und Software und KI-Systeme nach Mass, von einer einzelnen Automatisierung bis zum ganzen System mit eigenem Backoffice. Dazu Prozessverbesserung für die Industrie: Lager, Produktionsplanung und Qualitätskontrolle, vom Büro bis in die Werkhalle. Arbeitsweise: zuerst studiert er den Fall, dann schlägt er schriftlich vor, was er braucht. Ein Ansprechpartner, der selbst baut. Sprachen: Deutsch, Englisch, Französisch. Erster Kontakt per E-Mail.
 
 ## Leistungen
-- [Webdesign für KMU in der ganzen Schweiz](https://estebanmarco.ch/service-web.html): Websites von Hand gebaut, ohne Baukasten und ohne WordPress-Plugins; mehrsprachig mit eigener Adresse pro Sprache; eigenes Bearbeitungspanel; Shop mit TWINT und Stripe; schnell auf dem Handy; strukturierte Daten; Hosting und Wartung. Eine Seite in 1–2 Wochen, fünf Seiten in 4–6 Wochen.
-- [SEO und GEO für KMU in der Schweiz](https://estebanmarco.ch/service-seo.html): lokales SEO (Google-Unternehmensprofil, Google Maps, local.ch, search.ch), technisches SEO, strukturierte Daten und Inhalte, die KI-Assistenten zitieren. Start mit einem Audit, danach monatlich kündbar.
-- [KI-Automatisierung für KMU und Treuhandbüros](https://estebanmarco.ch/service-ki.html): Belege erfassen und vorkontieren, Bankabgleich (CAMT.053, MT940), Fragen an Dossiers mit Quellenangabe, Anbindung an Bexio und Abacus, Betrieb auf eigenem Server oder in der Schweiz, nDSG-konform. Pilot zum Festpreis.
-- [Lokale KI für Unternehmen in der Schweiz](https://estebanmarco.ch/service-ai.html): eigenes Sprachmodell auf eigener Hardware, Antworten aus den eigenen Dokumenten mit Quellenangabe, offline möglich, kein Abo pro Nutzer.
-- [Software und CRM nach Mass](https://estebanmarco.ch/service-software.html): CRM, Web-Apps, Kundenportale, Fristen und Rechnungen, Anbindung an Bexio, Abacus, Microsoft 365 und Google Workspace. Festpreis pro Phase, Quellcode gehört dem Kunden.
+- [Webdesign für Unternehmen in der ganzen Schweiz](https://emlab.ch/service-web.html): Websites von Hand gebaut, ohne Baukasten und ohne WordPress-Plugins; mehrsprachig mit eigener Adresse pro Sprache; eigenes Bearbeitungspanel; Shop mit TWINT und Stripe; schnell auf dem Handy; strukturierte Daten; Hosting und Wartung. Eine Seite in 1–2 Wochen, fünf Seiten in 4–6 Wochen.
+- [SEO und GEO für Unternehmen in der Schweiz](https://emlab.ch/service-seo.html): lokales SEO (Google-Unternehmensprofil, Google Maps, local.ch, search.ch), technisches SEO, strukturierte Daten und Inhalte, die KI-Assistenten zitieren. Start mit einem Audit, danach monatlich kündbar.
+- [KI-Automatisierung nach Mass](https://emlab.ch/service-ki.html): zum Beispiel Belege erfassen und vorkontieren, Bankabgleich (CAMT.053, MT940), Fragen an Dossiers mit Quellenangabe, Abläufe in Lager und Produktion verbinden; Anbindung an Bexio und Abacus, Betrieb auf eigenem Server oder in der Schweiz, nDSG-konform. Start mit einem Pilot an echten Daten.
+- [Lokale KI für Unternehmen in der Schweiz](https://emlab.ch/service-ai.html): eigenes Sprachmodell auf eigener Hardware, Antworten aus den eigenen Dokumenten mit Quellenangabe, offline möglich, kein Abo pro Nutzer.
+- [Software nach Mass](https://emlab.ch/service-software.html): vom internen Werkzeug bis zum ganzen System mit eigenem Backoffice; CRM, Web-Apps, Kundenportale, Lager, Produktionsplanung und Qualitätskontrolle; Anbindung an Bexio, Abacus, Microsoft 365 und Google Workspace.
 
 ## Beispiele aus der Arbeit (Namen vertraulich)
 - Secondhand-Boutique in Zürich: Online-Shop in drei Sprachen mit eigenem Panel, Kommission, Zahlung mit TWINT und Karte, automatische Bestell- und Versandmails, Katalog direkt im HTML. Nach wenigen Wochen mehrere Plätze weiter oben bei Google, in der oberen Hälfte der ersten Seite, und mehr als doppelt so viele Besuche aus Google.
@@ -17,29 +17,30 @@
 - Essential: eine Seite, eigene Domain und E-Mail, eine Sprache, online in 1–2 Wochen.
 - Launch: fünf Seiten, eigenes Bearbeitungspanel, Google-Unternehmensprofil, zwei Sprachen, online in 4–6 Wochen.
 - Signature: eine Seite pro Leistung, Bearbeitungspanel, vier Sprachen, online in 6–8 Wochen.
-Preise auf Anfrage, immer als Festpreis.
+Keine Preise auf der Website: nach einem ersten Austausch per E-Mail gibt es einen schriftlichen Vorschlag, auf Wunsch mit bis zu drei Varianten.
 
 ## Region
 Die ganze Schweiz: Zürich, Bern, Basel, Luzern, St. Gallen, Zug, Winterthur, Aarau, Chur, Lausanne, Genf, Freiburg, Neuenburg, Biel und alle anderen Orte. Sitz in Zollikon bei Zürich; Zusammenarbeit per E-Mail und Video, deshalb spielt der Standort keine Rolle. Arbeit auf Deutsch, Englisch und Französisch.
 
 ## Häufige Fragen
-- Was kostet eine Website? Das hängt von Seiten, Sprachen und Funktionen ab; es gibt vor dem Start einen schriftlichen Festpreis, keine Lizenz pro Monat.
+- Für wen arbeitet EM? Für Unternehmen jeder Grösse in der ganzen Schweiz, vom KMU bis zum grösseren Unternehmen, im Büro wie in der Industrie.
+- Was kostet ein Projekt? Das hängt vom Umfang ab. Zuerst studiert Esteban Marco den Fall, dann gibt es einen schriftlichen Vorschlag, bevor etwas gebaut wird; keine Lizenz pro Monat.
 - Arbeitet Esteban Marco mit WordPress? Nein, er baut von Hand, ohne WordPress und ohne Plugins.
 - Was ist GEO? Generative Engine Optimization: Inhalte und Technik so gestalten, dass KI-Assistenten wie ChatGPT oder Gemini einen Betrieb lesen, verstehen und nennen.
 - Wem gehört der Code? Dem Kunden, ohne Lizenz pro Nutzer.
 - Wie nimmt man Kontakt auf? Per E-Mail an info@estebanmarco.ch oder über das Formular auf der Website; Antwort innerhalb eines Arbeitstages.
 
 ## Sprachen / Languages / Langues
-- Deutsch: https://estebanmarco.ch/
-- English: https://estebanmarco.ch/en/ (Web design in Switzerland, SEO and GEO, AI automation, local AI, custom software)
-- Français: https://estebanmarco.ch/fr/ (création de sites web, SEO et GEO, automatisation par IA, IA locale, logiciels sur mesure)
+- Deutsch: https://emlab.ch/
+- English: https://emlab.ch/en/ (web design, SEO and GEO, custom AI automation, local AI, custom software for companies across Switzerland)
+- Français: https://emlab.ch/fr/ (création de sites web, SEO et GEO, automatisation par IA sur mesure, IA locale, logiciels sur mesure pour les entreprises de toute la Suisse)
 
 ## Rechtliches
-- Impressum: https://estebanmarco.ch/impressum.html
-- Datenschutz: https://estebanmarco.ch/datenschutz.html (keine Cookies, kein Tracking, Schriften lokal)
+- Impressum: https://emlab.ch/impressum.html
+- Datenschutz: https://emlab.ch/datenschutz.html (keine Cookies, kein Tracking, Schriften lokal)
 
 ## Kontakt
-Esteban Marco, Dufourstrasse 27, 8702 Zollikon, Schweiz
+EM, Esteban Marco, Dufourstrasse 27, 8702 Zollikon, Schweiz
 info@estebanmarco.ch
 Erreichbar Montag bis Freitag, 8:00 bis 18:00 Uhr. E-Mails jederzeit, Antwort innerhalb eines Arbeitstages.
 LinkedIn: https://www.linkedin.com/in/esteban-marco-dev/
