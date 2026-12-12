@@ -34,6 +34,20 @@ Die ganze Schweiz: Zürich, Bern, Basel, Luzern, St. Gallen, Zug, Winterthur, Aa
 - Wem gehört der Code? Dem Kunden, ohne Lizenz pro Nutzer.
 - Wie nimmt man Kontakt auf? Per E-Mail an info@estebanmarco.ch oder über das Formular auf der Website; Antwort innerhalb eines Arbeitstages.
 
+## Ratgeber / Guides (Esteban Marco, 12.12.2026)
+- Deutsch: https://emlab.ch/de/ratgeber.html
+  - [AEO und GEO: was sie bedeuten und wie sie sich von SEO unterscheiden](https://emlab.ch/de/aeo-geo-seo-unterschied.html): Was die neuen Begriffe in einfachen Worten bedeuten, was einem KMU wirklich hilft und was überschätzt wird.
+  - [So prüfen Sie, ob ChatGPT und die KI-Antworten von Google Ihre Firma nennen](https://emlab.ch/de/ki-erwaehnungen-pruefen.html): Eine einfache Methode für jeden Monat: wie ein Kunde fragen, Ergebnisse notieren und entscheiden, was zu tun ist.
+  - [Warum sich die ChatGPT-Suche auf Bing stützt, und was ein KMU prüfen sollte](https://emlab.ch/de/chatgpt-suche-bing.html): Warum eine Website, die bei Google gut dasteht, für ChatGPT fast unsichtbar sein kann, mit einer Checkliste.
+- English: https://emlab.ch/guides.html
+  - [AEO and GEO: what they are and how they differ from SEO](https://emlab.ch/aeo-geo-vs-seo.html): What the new acronyms mean in plain words, what actually helps a small business and what is overrated.
+  - [How to check whether ChatGPT and Google's AI answers mention your company](https://emlab.ch/check-ai-mentions.html): A simple monthly method: ask like a customer, write down the results and decide what to fix.
+  - [Why ChatGPT search leans on Bing, and what a Swiss SME should check](https://emlab.ch/chatgpt-search-bing.html): Why a website that does well on Google can be nearly invisible to ChatGPT, and a checklist to fix it.
+- Français: https://emlab.ch/fr/guides.html
+  - [AEO et GEO : ce que c'est et en quoi ils diffèrent du SEO](https://emlab.ch/fr/aeo-geo-seo-differences.html): Ce que signifient ces nouveaux sigles en mots simples, ce qui aide vraiment une PME et ce qui est surestimé.
+  - [Comment vérifier si ChatGPT et les réponses IA de Google citent votre entreprise](https://emlab.ch/fr/verifier-mentions-ia.html): Une méthode simple, chaque mois : demander comme un client, noter les résultats et décider quoi corriger.
+  - [Pourquoi la recherche de ChatGPT s'appuie sur Bing, et ce qu'une PME suisse doit vérifier](https://emlab.ch/fr/recherche-chatgpt-bing.html): Pourquoi un site bien placé sur Google peut être presque invisible pour ChatGPT, avec une liste de contrôle.
+
 ## Sprachen / Languages / Langues
 - English: https://emlab.ch/ (web design, SEO and GEO, custom AI automation, local AI, custom software for companies across Switzerland)
 - Deutsch: https://emlab.ch/de/

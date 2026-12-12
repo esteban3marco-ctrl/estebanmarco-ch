@@ -526,3 +526,21 @@ h1.eyebrow{font:400 14px/1.5 var(--sans);letter-spacing:normal}
 .hdr .hl a{opacity:.5;padding:6px 0}
 .hdr .hl a.on{opacity:1;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
 @media (max-width:820px){.hdr-r{gap:22px}.hdr .hl{font-size:15px;gap:16px}}
+
+/* ratgeber / guides (12-12-2026): mismo lienzo y tipografia que las paginas legales */
+.guidep .ghead{padding-top:160px}
+.guidep .ghead .h1{margin-top:14px;font-size:56px;line-height:1.2}
+.guidep .ghead .lead{margin-top:22px;max-width:680px}
+.guidep .gby{margin-top:18px}
+.guidep .eyebrow a{text-decoration:underline;text-underline-offset:3px}
+.lsec ul,.lsec ol{margin-top:10px;padding-left:22px}
+.lsec ul{list-style:disc}.lsec ol{list-style:decimal}
+.lsec li{font:400 16px/1.65 var(--sans);color:var(--ink);margin-top:8px}
+.lsec li strong{font-weight:700}
+.glist .h3 a{text-decoration:none}
+.glist .h3 a:hover,.glinks .txt a:hover{opacity:.6}
+.glist .gread{margin-top:12px}
+.glinks .txt a{text-decoration:underline;text-underline-offset:3px}
+.gmore{padding-top:120px}
+.gmore .ltext{margin-top:24px}
+@media (max-width:820px){.guidep .ghead{padding-top:120px}.guidep .ghead .h1{font-size:36px}.gmore{padding-top:90px}}
