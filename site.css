@@ -249,7 +249,7 @@ section{position:relative;z-index:1}
 .modal.open .box{transform:none}
 .modal .box img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:top}
 .modal .mbody{padding:32px}
-.modal .x{position:absolute;top:22px;right:22px;width:40px;height:40px;border-radius:50%;background:#fff;font:400 22px/40px var(--ui);text-align:center}
+.modal .x{position:absolute;z-index:5;cursor:pointer;top:22px;right:22px;width:40px;height:40px;border-radius:50%;background:#fff;font:400 22px/40px var(--ui);text-align:center}
 .modal .p{margin-top:14px;color:var(--ink2)}
 .modal .btn{margin-top:24px}
 .field{display:block;margin-top:16px}
