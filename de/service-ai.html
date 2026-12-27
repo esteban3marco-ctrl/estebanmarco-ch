@@ -61,8 +61,8 @@
 <div class="modal" id="m-form" role="dialog" aria-modal="true" aria-label="Erzählen Sie mir kurz davon"><div class="box" style="position:relative">
 <button class="x" aria-label="×">×</button><div class="mbody">
 <p class="eyebrow">Nächster Schritt</p><h3 class="h3" style="margin-top:10px">Erzählen Sie mir kurz davon</h3>
-<form id="contact-form" action="https://formsubmit.co/ajax/8762b3d7d4a3f17703cbfe933762346f" method="POST" data-ok="Danke. Ich melde mich innerhalb eines Arbeitstages." data-err="Das hat nicht geklappt. Schreiben Sie mir bitte direkt an info@estebanmarco.ch.">
-<input type="hidden" name="_subject" value="Neue Anfrage über emlab.ch"><input type="hidden" name="_template" value="table">
+<form id="contact-form" action="/api/contact" method="POST" data-ok="Danke. Ich melde mich innerhalb eines Arbeitstages." data-err="Das hat nicht geklappt. Schreiben Sie mir bitte direkt an info@estebanmarco.ch.">
+<input type="hidden" name="lang" value="de">
 <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off">
 <label class="field"><span>Name</span><input name="name" required autocomplete="name"></label>
 <label class="field"><span>E-Mail</span><input name="email" type="email" required autocomplete="email"></label>
@@ -71,4 +71,4 @@
 <button class="btn wide" type="submit" style="margin-top:20px">Senden</button>
 <p class="form-ok" role="status"></p>
 </form></div></div></div>
-<script src="/site.js?v=5" defer></script></body></html>
+<script src="/site.js?v=6" defer></script></body></html>

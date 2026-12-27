@@ -1,0 +1,8 @@
+{
+  "name": "emlab-ch",
+  "private": true,
+  "description": "emlab.ch: web estatica (build.py) + api/contact.js para el formulario",
+  "dependencies": {
+    "nodemailer": "^6.9.16"
+  }
+}

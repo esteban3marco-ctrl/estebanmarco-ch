@@ -54,14 +54,16 @@
   });
   d.addEventListener('keydown', function (e) { if (e.key === 'Escape') { closeAll(); root.classList.remove('menu-open'); } });
 
-  // formulario de contacto (FormSubmit, mismo endpoint que la web anterior)
+  // formulario de contacto: función propia /api/contact (correo + copia en la base de datos).
+  // Solo se da las gracias si el servidor confirma {ok:true}; cualquier otra cosa enseña el aviso de error.
   var form = d.getElementById('contact-form');
   if (form) form.addEventListener('submit', function (e) {
     e.preventDefault();
     var btn = form.querySelector('button[type=submit]'), ok = form.querySelector('.form-ok');
+    var data = {}; new FormData(form).forEach(function (v, k) { data[k] = v; });
     btn.disabled = true; btn.style.opacity = .5;
-    fetch(form.action, { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form) })
-      .then(function (r) { return r.json(); })
+    fetch(form.action, { method: 'POST', headers: { Accept: 'application/json', 'Content-Type': 'application/json' }, body: JSON.stringify(data) })
+      .then(function (r) { return r.json().then(function (j) { if (!r.ok || !j.ok) throw new Error('no ok'); }); })
       .then(function () { ok.textContent = form.dataset.ok; ok.style.display = 'block'; form.reset(); })
       .catch(function () { ok.textContent = form.dataset.err; ok.style.display = 'block'; })
       .finally(function () { btn.disabled = false; btn.style.opacity = 1; });
